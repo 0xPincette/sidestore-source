@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.6.0",
+          "buildVersion": "9",
+          "date": "2026-12-04T21:21:55Z",
+          "localizedDescription": "Approve, steer and pick the model from a chat; attach photos and files; dictate and listen; manage scheduled tasks, skills and toolsets in a new Hermes tab; light and dark appearance.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.6.0-9.ipa",
+          "size": 2313922,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "8",
           "date": "2026-11-24T18:31:19Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.2.0-4.ipa",
           "size": 1092441,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "3",
-          "date": "2026-11-15T10:13:22Z",
-          "localizedDescription": "Chats: browse, search, start a new chat and send with a live reply. Links open a chat or an ask.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.1.0-3.ipa",
-          "size": 904857,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.5.0",
-      "versionDate": "2026-11-24T18:31:19Z",
-      "versionDescription": "Project views now show progress, decisions, and a direct way to start a session.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.5.0-8.ipa",
-      "size": 1228879
+      "version": "1.6.0",
+      "versionDate": "2026-12-04T21:21:55Z",
+      "versionDescription": "Approve, steer and pick the model from a chat; attach photos and files; dictate and listen; manage scheduled tasks, skills and toolsets in a new Hermes tab; light and dark appearance.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.6.0-9.ipa",
+      "size": 2313922
     }
   ],
   "news": []
