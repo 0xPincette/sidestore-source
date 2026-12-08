@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "10",
+          "date": "2026-12-08T04:42:35Z",
+          "localizedDescription": "Talk mode: speak, pause, and it is sent. Replies appear at an even pace with thinking and tool calls shown as they happen. Load older chats and find scheduled or closed sessions under Other.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.7.0-10.ipa",
+          "size": 2355941,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "9",
           "date": "2026-12-04T21:21:55Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.3.0-5.ipa",
           "size": 1152443,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "4",
-          "date": "2026-11-15T18:32:56Z",
-          "localizedDescription": "Projects home: each project shows its latest brief, what needs you and a chat box. Run or fix a brief that failed.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.2.0-4.ipa",
-          "size": 1092441,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.6.0",
-      "versionDate": "2026-12-04T21:21:55Z",
-      "versionDescription": "Approve, steer and pick the model from a chat; attach photos and files; dictate and listen; manage scheduled tasks, skills and toolsets in a new Hermes tab; light and dark appearance.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.6.0-9.ipa",
-      "size": 2313922
+      "version": "1.7.0",
+      "versionDate": "2026-12-08T04:42:35Z",
+      "versionDescription": "Talk mode: speak, pause, and it is sent. Replies appear at an even pace with thinking and tool calls shown as they happen. Load older chats and find scheduled or closed sessions under Other.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.7.0-10.ipa",
+      "size": 2355941
     }
   ],
   "news": []
