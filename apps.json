@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.4",
+          "buildVersion": "15",
+          "date": "2026-12-12T16:13:33Z",
+          "localizedDescription": "Make delegated chats clearer and easier to expand.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.4-15.ipa",
+          "size": 2425582,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.3",
           "buildVersion": "14",
           "date": "2026-12-12T11:52:12Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.0-11.ipa",
           "size": 2390285,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.7.0",
-          "buildVersion": "10",
-          "date": "2026-12-08T04:42:35Z",
-          "localizedDescription": "Talk mode: speak, pause, and it is sent. Replies appear at an even pace with thinking and tool calls shown as they happen. Load older chats and find scheduled or closed sessions under Other.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.7.0-10.ipa",
-          "size": 2355941,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.8.3",
-      "versionDate": "2026-12-12T11:52:12Z",
-      "versionDescription": "Fix photo picking and show delegated work under its chat.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.3-14.ipa",
-      "size": 2422604
+      "version": "1.8.4",
+      "versionDate": "2026-12-12T16:13:33Z",
+      "versionDescription": "Make delegated chats clearer and easier to expand.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.4-15.ipa",
+      "size": 2425582
     }
   ],
   "news": []
