@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.2",
+          "buildVersion": "13",
+          "date": "2026-12-12T10:07:57Z",
+          "localizedDescription": "Fix choosing photos when sending feedback.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.2-13.ipa",
+          "size": 2390836,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.1",
           "buildVersion": "12",
           "date": "2026-12-12T08:12:16Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.6.0-9.ipa",
           "size": 2313922,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.5.0",
-          "buildVersion": "8",
-          "date": "2026-11-24T18:31:19Z",
-          "localizedDescription": "Project views now show progress, decisions, and a direct way to start a session.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.5.0-8.ipa",
-          "size": 1228879,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.8.1",
-      "versionDate": "2026-12-12T08:12:16Z",
-      "versionDescription": "Fix blank feedback screen after shaking your phone.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.1-12.ipa",
-      "size": 2390011
+      "version": "1.8.2",
+      "versionDate": "2026-12-12T10:07:57Z",
+      "versionDescription": "Fix choosing photos when sending feedback.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.2-13.ipa",
+      "size": 2390836
     }
   ],
   "news": []
