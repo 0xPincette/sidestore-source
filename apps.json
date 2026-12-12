@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.1",
+          "buildVersion": "12",
+          "date": "2026-12-12T08:12:16Z",
+          "localizedDescription": "Fix blank feedback screen after shaking your phone.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.1-12.ipa",
+          "size": 2390011,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.0",
           "buildVersion": "11",
           "date": "2026-12-12T07:43:30Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.5.0-8.ipa",
           "size": 1228879,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.4.0",
-          "buildVersion": "6",
-          "date": "2026-11-24T07:37:21Z",
-          "localizedDescription": "Version 1.4.0",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.4.0-6.ipa",
-          "size": 1187515,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.8.0",
-      "versionDate": "2026-12-12T07:43:30Z",
-      "versionDescription": "Shake your phone to report a problem with a description and photos, then follow Hermes in the new chat.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.0-11.ipa",
-      "size": 2390285
+      "version": "1.8.1",
+      "versionDate": "2026-12-12T08:12:16Z",
+      "versionDescription": "Fix blank feedback screen after shaking your phone.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.1-12.ipa",
+      "size": 2390011
     }
   ],
   "news": []
