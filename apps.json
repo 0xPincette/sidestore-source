@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.8.3",
+          "buildVersion": "14",
+          "date": "2026-12-12T11:52:12Z",
+          "localizedDescription": "Fix photo picking and show delegated work under its chat.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.3-14.ipa",
+          "size": 2422604,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.2",
           "buildVersion": "13",
           "date": "2026-12-12T10:07:57Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.7.0-10.ipa",
           "size": 2355941,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.6.0",
-          "buildVersion": "9",
-          "date": "2026-12-04T21:21:55Z",
-          "localizedDescription": "Approve, steer and pick the model from a chat; attach photos and files; dictate and listen; manage scheduled tasks, skills and toolsets in a new Hermes tab; light and dark appearance.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.6.0-9.ipa",
-          "size": 2313922,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.8.2",
-      "versionDate": "2026-12-12T10:07:57Z",
-      "versionDescription": "Fix choosing photos when sending feedback.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.2-13.ipa",
-      "size": 2390836
+      "version": "1.8.3",
+      "versionDate": "2026-12-12T11:52:12Z",
+      "versionDescription": "Fix photo picking and show delegated work under its chat.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.3-14.ipa",
+      "size": 2422604
     }
   ],
   "news": []
