@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.9.0",
+          "buildVersion": "17",
+          "date": "2026-12-19T21:49:28Z",
+          "localizedDescription": "Follow chats live, clearer delegated work, and a new project page.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.9.0-17.ipa",
+          "size": 2536786,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.5",
           "buildVersion": "16",
           "date": "2026-12-12T23:11:58Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.2-13.ipa",
           "size": 2390836,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.1",
-          "buildVersion": "12",
-          "date": "2026-12-12T08:12:16Z",
-          "localizedDescription": "Fix blank feedback screen after shaking your phone.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.1-12.ipa",
-          "size": 2390011,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.8.5",
-      "versionDate": "2026-12-12T23:11:58Z",
-      "versionDescription": "Fix opening and navigating delegated chats.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.5-16.ipa",
-      "size": 2429414
+      "version": "1.9.0",
+      "versionDate": "2026-12-19T21:49:28Z",
+      "versionDescription": "Follow chats live, clearer delegated work, and a new project page.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.9.0-17.ipa",
+      "size": 2536786
     }
   ],
   "news": []
