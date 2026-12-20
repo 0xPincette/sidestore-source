@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.10.0",
+          "buildVersion": "18",
+          "date": "2026-12-20T20:01:12Z",
+          "localizedDescription": "See every unfinished chat and job in one list, and clearer project pages.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.10.0-18.ipa",
+          "size": 2691798,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.9.0",
           "buildVersion": "17",
           "date": "2026-12-19T21:49:28Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.3-14.ipa",
           "size": 2422604,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.8.2",
-          "buildVersion": "13",
-          "date": "2026-12-12T10:07:57Z",
-          "localizedDescription": "Fix choosing photos when sending feedback.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.8.2-13.ipa",
-          "size": 2390836,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.9.0",
-      "versionDate": "2026-12-19T21:49:28Z",
-      "versionDescription": "Follow chats live, clearer delegated work, and a new project page.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.9.0-17.ipa",
-      "size": 2536786
+      "version": "1.10.0",
+      "versionDate": "2026-12-20T20:01:12Z",
+      "versionDescription": "See every unfinished chat and job in one list, and clearer project pages.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.10.0-18.ipa",
+      "size": 2691798
     }
   ],
   "news": []
