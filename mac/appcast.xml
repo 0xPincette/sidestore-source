@@ -3,6 +3,14 @@
     <channel>
         <title>Command Desk</title>
         <item>
+            <title>1.11.0</title>
+            <pubDate>Mon, 21 Dec 2026 04:36:08 +0000</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://0xpincette.github.io/sidestore-source/mac/CommandDesk-1.11.0-19.zip" length="6001187" type="application/octet-stream" sparkle:edSignature="ptpdmkGIqRuWkKmp3ltqNp/oEUzA66Is/PpjZ4LaaRLEfo5QudpsEbUHnQjJGd/oToMGY4t8IVwR0P8TGIwACw=="/>
+        </item>
+        <item>
             <title>1.10.0</title>
             <pubDate>Sun, 20 Dec 2026 20:02:22 +0000</pubDate>
             <sparkle:version>18</sparkle:version>
@@ -33,14 +41,6 @@
             <sparkle:shortVersionString>1.8.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://0xpincette.github.io/sidestore-source/mac/CommandDesk-1.8.4-15.zip" length="5324191" type="application/octet-stream" sparkle:edSignature="tqlub7gTXmQBSCsRbpF5N+kuQr27q92buXic5fc+WMYHH+KDzcNzCIANSFbEyMAShvTal8JvpeV0xdbCNIr2BA=="/>
-        </item>
-        <item>
-            <title>1.8.3</title>
-            <pubDate>Sat, 12 Dec 2026 11:53:06 +0000</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>1.8.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://0xpincette.github.io/sidestore-source/mac/CommandDesk-1.8.3-14.zip" length="5324193" type="application/octet-stream" sparkle:edSignature="zIfC82eDhlTCPvql03YFqzjhF8P8qZnHbq95XjRAbYjRhMxU+Tgmj2Ma5pMb78w6wsj3NIeRGv6QsW+Z6/BYDw=="/>
         </item>
     </channel>
 </rss>
