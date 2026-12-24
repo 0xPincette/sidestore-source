@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.13.1",
+          "buildVersion": "23",
+          "date": "2026-12-24T15:20:43Z",
+          "localizedDescription": "Approvals from a chat work again, Hermes's questions can be answered, dictation keeps your words after a pause",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.1-23.ipa",
+          "size": 3240249,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.13.0",
           "buildVersion": "22",
           "date": "2026-12-23T08:27:44Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.10.0-18.ipa",
           "size": 2691798,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.9.0",
-          "buildVersion": "17",
-          "date": "2026-12-19T21:49:28Z",
-          "localizedDescription": "Follow chats live, clearer delegated work, and a new project page.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.9.0-17.ipa",
-          "size": 2536786,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.13.0",
-      "versionDate": "2026-12-23T08:27:44Z",
-      "versionDescription": "Needs you list on Home, a status card on every project, close chats, calmer chat list and transcript",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.0-22.ipa",
-      "size": 3169053
+      "version": "1.13.1",
+      "versionDate": "2026-12-24T15:20:43Z",
+      "versionDescription": "Approvals from a chat work again, Hermes's questions can be answered, dictation keeps your words after a pause",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.1-23.ipa",
+      "size": 3240249
     }
   ],
   "news": []
