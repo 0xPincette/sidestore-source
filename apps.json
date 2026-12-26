@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.13.2",
+          "buildVersion": "24",
+          "date": "2026-12-26T07:34:28Z",
+          "localizedDescription": "The Mac app says when an update is ready and offers Relaunch to Update",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.2-24.ipa",
+          "size": 3240253,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.13.1",
           "buildVersion": "23",
           "date": "2026-12-24T15:20:43Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.11.0-19.ipa",
           "size": 2732812,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.10.0",
-          "buildVersion": "18",
-          "date": "2026-12-20T20:01:12Z",
-          "localizedDescription": "See every unfinished chat and job in one list, and clearer project pages.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.10.0-18.ipa",
-          "size": 2691798,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.13.1",
-      "versionDate": "2026-12-24T15:20:43Z",
-      "versionDescription": "Approvals from a chat work again, Hermes's questions can be answered, dictation keeps your words after a pause",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.1-23.ipa",
-      "size": 3240249
+      "version": "1.13.2",
+      "versionDate": "2026-12-26T07:34:28Z",
+      "versionDescription": "The Mac app says when an update is ready and offers Relaunch to Update",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.2-24.ipa",
+      "size": 3240253
     }
   ],
   "news": []
