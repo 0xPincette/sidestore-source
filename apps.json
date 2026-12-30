@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.14.0",
+          "buildVersion": "25",
+          "date": "2026-12-30T21:51:14Z",
+          "localizedDescription": "A clearer project page with status cards and progress.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.14.0-25.ipa",
+          "size": 3338501,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.13.2",
           "buildVersion": "24",
           "date": "2026-12-26T07:34:28Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.12.0-20.ipa",
           "size": 2738354,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.11.0",
-          "buildVersion": "19",
-          "date": "2026-12-21T04:34:52Z",
-          "localizedDescription": "Reply under a beat's brief and see when the next brief used it.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.11.0-19.ipa",
-          "size": 2732812,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.13.2",
-      "versionDate": "2026-12-26T07:34:28Z",
-      "versionDescription": "The Mac app says when an update is ready and offers Relaunch to Update",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.2-24.ipa",
-      "size": 3240253
+      "version": "1.14.0",
+      "versionDate": "2026-12-30T21:51:14Z",
+      "versionDescription": "A clearer project page with status cards and progress.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.14.0-25.ipa",
+      "size": 3338501
     }
   ],
   "news": []
