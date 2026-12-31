@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.15.0",
+          "buildVersion": "26",
+          "date": "2026-12-31T05:32:40Z",
+          "localizedDescription": "Organize conversations with tags and a dedicated Inbox.",
+          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.15.0-26.ipa",
+          "size": 3393153,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.14.0",
           "buildVersion": "25",
           "date": "2026-12-30T21:51:14Z",
@@ -53,26 +62,17 @@
           "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.13.0-22.ipa",
           "size": 3169053,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.12.0",
-          "buildVersion": "20",
-          "date": "2026-12-21T06:37:38Z",
-          "localizedDescription": "Your chat bubbles show only what you wrote: image paths and gateway notes are gone, and a scheduled job's prompt folds away.",
-          "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.12.0-20.ipa",
-          "size": 2738354,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.14.0",
-      "versionDate": "2026-12-30T21:51:14Z",
-      "versionDescription": "A clearer project page with status cards and progress.",
-      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.14.0-25.ipa",
-      "size": 3338501
+      "version": "1.15.0",
+      "versionDate": "2026-12-31T05:32:40Z",
+      "versionDescription": "Organize conversations with tags and a dedicated Inbox.",
+      "downloadURL": "https://0xpincette.github.io/sidestore-source/ipa/com.hermes.commanddesk.ios-1.15.0-26.ipa",
+      "size": 3393153
     }
   ],
   "news": []
